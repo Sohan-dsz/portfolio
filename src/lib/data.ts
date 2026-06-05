@@ -12,6 +12,7 @@ import {
   Briefcase,
   Trophy,
   Award,
+  Server,
 } from "lucide-react";
 
 export const personal = {
@@ -63,68 +64,85 @@ export type SkillCategory = {
 
 export const skillCategories: SkillCategory[] = [
   {
-    category: "Programming",
+    category: "Languages",
     icon: Code2,
     accent: "from-neon-blue to-neon-cyan",
     skills: [
       { name: "Python", level: 92 },
-      { name: "Java", level: 82 },
-      { name: "C++", level: 78 },
-      { name: "JavaScript", level: 85 },
+      { name: "SQL", level: 85 },
+      { name: "JavaScript / TypeScript", level: 84 },
+      { name: "Java", level: 80 },
+      { name: "C++", level: 75 },
     ],
   },
   {
-    category: "AI / ML",
+    category: "AI / ML Engineering",
     icon: Brain,
     accent: "from-neon-purple to-neon-pink",
     skills: [
-      { name: "TensorFlow", level: 86 },
-      { name: "PyTorch", level: 84 },
+      { name: "PyTorch", level: 86 },
+      { name: "TensorFlow / Keras", level: 84 },
       { name: "Scikit-Learn", level: 88 },
-      { name: "NLP", level: 85 },
-      { name: "Computer Vision", level: 80 },
+      { name: "Hugging Face Transformers", level: 82 },
+      { name: "LLMs, RAG & LangChain", level: 84 },
+      { name: "NLP & Computer Vision", level: 83 },
     ],
   },
   {
-    category: "Data Science",
+    category: "Data Science & Analytics",
     icon: LineChart,
     accent: "from-neon-cyan to-neon-blue",
     skills: [
-      { name: "Pandas", level: 90 },
-      { name: "NumPy", level: 90 },
-      { name: "Matplotlib", level: 84 },
-      { name: "Power BI", level: 78 },
+      { name: "Pandas & NumPy", level: 90 },
+      { name: "Matplotlib / Seaborn", level: 84 },
+      { name: "Statistics & EDA", level: 82 },
+      { name: "Power BI", level: 80 },
+      { name: "Jupyter / Colab", level: 88 },
     ],
   },
   {
-    category: "Web Development",
+    category: "MLOps & Cloud",
+    icon: Server,
+    accent: "from-neon-cyan to-neon-purple",
+    skills: [
+      { name: "Docker", level: 80 },
+      { name: "Git & GitHub", level: 88 },
+      { name: "FastAPI & REST APIs", level: 84 },
+      { name: "AWS / Oracle Cloud (OCI)", level: 78 },
+      { name: "CI/CD & Linux", level: 78 },
+    ],
+  },
+  {
+    category: "Full-Stack Web",
     icon: Globe,
     accent: "from-neon-blue to-neon-violet",
     skills: [
-      { name: "React", level: 88 },
-      { name: "Next.js", level: 84 },
+      { name: "React & Next.js", level: 86 },
       { name: "Node.js", level: 80 },
       { name: "Tailwind CSS", level: 90 },
+      { name: "TypeScript", level: 82 },
     ],
   },
   {
     category: "Salesforce",
     icon: Cloud,
-    accent: "from-neon-cyan to-neon-purple",
+    accent: "from-neon-violet to-neon-cyan",
     skills: [
-      { name: "Apex", level: 78 },
-      { name: "LWC", level: 80 },
-      { name: "Flow Builder", level: 85 },
-      { name: "SOQL", level: 82 },
+      { name: "Apex", level: 80 },
+      { name: "Lightning Web Components", level: 82 },
+      { name: "Flow Builder", level: 86 },
+      { name: "SOQL / SOSL", level: 82 },
+      { name: "Sales & Service Cloud", level: 78 },
     ],
   },
   {
     category: "Databases",
     icon: Database,
-    accent: "from-neon-violet to-neon-pink",
+    accent: "from-neon-pink to-neon-purple",
     skills: [
-      { name: "MySQL", level: 84 },
+      { name: "MySQL / PostgreSQL", level: 84 },
       { name: "MongoDB", level: 80 },
+      { name: "Vector DBs (FAISS / Pinecone)", level: 76 },
     ],
   },
 ];
@@ -335,6 +353,11 @@ export type Certification = {
   category: "Oracle" | "Salesforce" | "AI/ML" | "Data Science" | "Other";
   year: string;
   gradient: string;
+  // Drop a certificate image (PNG/JPG) in public/certificates/ and set its path here.
+  // If the file is missing the card gracefully falls back to a badge icon.
+  image?: string;
+  // Optional link to verify the credential online.
+  credentialUrl?: string;
 };
 
 export const certifications: Certification[] = [
@@ -344,6 +367,7 @@ export const certifications: Certification[] = [
     category: "AI/ML",
     year: "2025",
     gradient: "from-purple-500/40 to-fuchsia-500/30",
+    image: "/certificates/oci-generative-ai-professional.png",
   },
   {
     title: "OCI 2025 Certified AI Foundations Associate",
@@ -351,6 +375,7 @@ export const certifications: Certification[] = [
     category: "AI/ML",
     year: "2025",
     gradient: "from-blue-500/40 to-cyan-500/30",
+    image: "/certificates/oci-ai-foundations-associate.png",
   },
   {
     title: "OCI 2025 Certified Foundations Associate",
@@ -358,6 +383,7 @@ export const certifications: Certification[] = [
     category: "Oracle",
     year: "2025",
     gradient: "from-rose-500/40 to-orange-500/30",
+    image: "/certificates/oci-foundations-associate.png",
   },
   {
     title: "Privacy and Security in Online Social Media",
@@ -365,6 +391,7 @@ export const certifications: Certification[] = [
     category: "Other",
     year: "2024",
     gradient: "from-emerald-500/40 to-teal-500/30",
+    image: "/certificates/nptel-privacy-security.png",
   },
   {
     title: "Applied Positive Psychology",
@@ -372,6 +399,7 @@ export const certifications: Certification[] = [
     category: "Other",
     year: "2024",
     gradient: "from-cyan-500/40 to-sky-500/30",
+    image: "/certificates/coursera-positive-psychology.png",
   },
   {
     title: "Salesforce Flow & Lightning Essentials",
@@ -379,6 +407,7 @@ export const certifications: Certification[] = [
     category: "Salesforce",
     year: "2025",
     gradient: "from-sky-500/40 to-indigo-500/30",
+    image: "/certificates/salesforce-flow-lightning.png",
   },
 ];
 
@@ -405,7 +434,7 @@ export type Stat = { label: string; value: number; suffix: string; icon: LucideI
 export const stats: Stat[] = [
   { label: "Projects Completed", value: 12, suffix: "+", icon: Boxes },
   { label: "Certifications Earned", value: 6, suffix: "+", icon: Award },
-  { label: "Technologies Mastered", value: 25, suffix: "+", icon: Cpu },
+  { label: "Technologies Mastered", value: 30, suffix: "+", icon: Cpu },
   { label: "Competitions Participated", value: 4, suffix: "+", icon: Trophy },
 ];
 

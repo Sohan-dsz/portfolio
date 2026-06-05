@@ -8,8 +8,8 @@ import { skillCategories } from "@/lib/data";
 
 const highlights = [
   { value: 2, suffix: "+", label: "Years Building" },
-  { value: 25, suffix: "+", label: "Technologies Learned" },
-  { value: 6, suffix: "+", label: "Domains Explored" },
+  { value: 30, suffix: "+", label: "Technologies Learned" },
+  { value: 7, suffix: "", label: "Domains Explored" },
 ];
 
 export function Skills() {
